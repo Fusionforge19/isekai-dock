@@ -76,21 +76,19 @@ That is the idea behind this project. Every theme is a different world for your 
 
 ## Gallery
 
-Screenshots of each theme are added here as they are ready. To see any theme on your own PC, install the mod and pick it from the dropdown.
+Here are some of the themes. Install the mod to try every one from the dropdown.
 
-<!--
-HOW TO ADD SCREENSHOTS
-1. Put your images in a folder named "screenshots" in the repo.
-2. Delete the lines "<!--" and "-->" around the block below, and fix the file names.
+### MHA Plus Ultra
+<img src="mha-plus-ultra.png" width="100%">
 
-| | |
-|---|---|
-| ![Frost Realm](screenshots/frost-realm.png) | ![Seaside Dusk](screenshots/seaside-dusk.png) |
-| **Frost Realm** | **Seaside Dusk** |
-| ![MHA Plus Ultra](screenshots/mha-plus-ultra.png) | ![Powder Twilight](screenshots/powder-twilight.png) |
-| **MHA Plus Ultra** | **Powder Twilight** |
--->
+### April Melody
+<img src="april-melody.png" width="100%">
 
+### Powder Twilight
+<img src="powder-twilight.png" width="100%">
+
+### Your Name Comet Sunset
+<img src="your-name-comet-sunset.png" width="100%">
 ---
 
 ## Requirements
